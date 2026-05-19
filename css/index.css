@@ -1,0 +1,88 @@
+.header{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+.lista{
+    display: flex;
+}
+.tres_puntos{
+    display: flex;
+
+}
+
+.contenedor{
+    margin-top: -60px;
+    margin-bottom: 60px;
+    border: none;
+}
+
+.tarjeta_portada{
+    margin-top: 00px;
+}
+
+.posicion{
+    position:absolute;
+    bottom: 60px;
+    left: 50%;
+    /*transform: translate(-50%, -50%) de otra forma para centrar*/
+
+}
+
+.titulo{
+    font-size: 55px;
+    font-weight: bold;
+    
+}
+
+.card{
+
+border: none;
+}
+
+.otros_tours{
+      position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.boton_otros{
+     
+    position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.enlace {
+    text-decoration: none; /* Quita el subrayado */
+    color: inherit;        /* Hereda el color del texto circundante */
+}
+
+.enlace:hover {
+    color: rgb(8, 192, 161);
+}
+
+.contenedor2{
+    margin-top: 140px;
+}
+.contenedor3{
+    margin-top: 70px;
+}
+
+img {
+  transition: transform 0.3s ease; /* Transición suave */
+}
+img:hover {
+  transform: scale(1.1); /* Aumenta un 20% al pasar el mouse */
+}
+
+.imgt {
+  transition: transform 0.3s ease; /* Transición suave */
+}
+.imgt:hover {
+  transform: scale(1.5); /* Aumenta un 20% al pasar el mouse */
+}
+
